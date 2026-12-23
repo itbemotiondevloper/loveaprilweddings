@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { siteConfig } from "@/data/site";
 import { MaskImage } from "@/components/motion/MaskImage";
+import { DestinationsPreviewSection } from "@/components/home/DestinationsPreviewSection";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 
 export const metadata: Metadata = {
@@ -78,6 +79,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <DestinationsPreviewSection />
 
       <SiteFooter variant="compact" />
     </>

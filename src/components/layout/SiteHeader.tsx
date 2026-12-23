@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
@@ -8,6 +9,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { siteConfig } from "@/data/site";
 
 const leftLinks = [
+  { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
 ];
@@ -42,10 +44,10 @@ export function SiteHeader() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 h-16 transition-all duration-500 ${
+        className={`fixed inset-x-0 top-0 z-50 h-20 transition-all duration-500 ${
           useLightText
             ? "bg-transparent text-porcelain"
-            : "border-b border-ink/10 bg-porcelain/95 text-ink backdrop-blur-md"
+            : "border-b border-porcelain/15 bg-oxblood/95 text-porcelain backdrop-blur-md"
         }`}
       >
         <div className="mx-auto grid h-full max-w-[1440px] grid-cols-3 items-center px-6 md:px-12">
@@ -60,14 +62,16 @@ export function SiteHeader() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`nav-label relative py-1 transition-opacity ${
+                  className={`nav-label group relative py-1 transition-opacity ${
                     active ? "opacity-100" : "opacity-75 hover:opacity-100"
                   }`}
                 >
                   {item.label}
-                  {active && (
-                    <span className="absolute bottom-0 left-0 h-px w-full bg-current" />
-                  )}
+                  <span
+                    className={`absolute bottom-0 left-0 h-px w-full origin-left bg-current transition-transform duration-300 ${
+                      active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
+                    }`}
+                  />
                 </Link>
               );
             })}
@@ -89,9 +93,17 @@ export function SiteHeader() {
           <div className="flex justify-center">
             <Link
               href="/"
-              className="text-center font-serif text-lg tracking-[0.14em] uppercase transition-opacity hover:opacity-80 md:text-xl"
+              aria-label="Love April Weddings Home"
+              className="flex items-center transition-opacity hover:opacity-80"
             >
-              Love April
+              <Image
+                src="/logo.webp"
+                alt="Love April Weddings"
+                width={220}
+                height={64}
+                priority
+                className="h-12 w-auto object-contain transition-all duration-300 md:h-14"
+              />
             </Link>
           </div>
 
@@ -107,14 +119,16 @@ export function SiteHeader() {
                   <Link
                     key={item.href}
                     href={item.href}
-                    className={`nav-label relative py-1 transition-opacity ${
+                    className={`nav-label group relative py-1 transition-opacity ${
                       active ? "opacity-100" : "opacity-75 hover:opacity-100"
                     }`}
                   >
                     {item.label}
-                    {active && (
-                      <span className="absolute bottom-0 left-0 h-px w-full bg-current" />
-                    )}
+                    <span
+                      className={`absolute bottom-0 left-0 h-px w-full origin-left bg-current transition-transform duration-300 ${
+                        active ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
+                      }`}
+                    />
                   </Link>
                 );
               })}
@@ -122,13 +136,9 @@ export function SiteHeader() {
 
             <Link
               href="/contact"
-              className={`nav-label border px-4 py-1.5 transition-colors duration-300 ${
-                useLightText
-                  ? "border-porcelain/50 text-porcelain hover:bg-porcelain hover:text-ink"
-                  : "border-ink/30 text-ink hover:bg-oxblood hover:border-oxblood hover:text-porcelain"
-              }`}
+              className="nav-label border border-porcelain/50 px-5 py-2 text-porcelain transition-colors duration-300 hover:border-brass hover:bg-brass hover:text-charcoal"
             >
-              Enquire
+              Contact
             </Link>
           </div>
         </div>

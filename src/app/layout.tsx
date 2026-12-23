@@ -54,6 +54,10 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  icons: {
+    icon: "/images/love-april-favicon.png",
+    apple: "/images/love-april-favicon.png",
+  },
 };
 
 export default function RootLayout({
