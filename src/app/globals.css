@@ -1,26 +1,79 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-porcelain: #F8F5EF;
+  --bg-parchment: #E6DDD0;
+  --accent-oxblood: #411F2B;
+  --accent-brass: #A08B6B;
+  --ink-charcoal: #211E1B;
+
+  --background: var(--bg-porcelain);
+  --foreground: var(--ink-charcoal);
 }
 
 @theme inline {
+  --color-porcelain: var(--bg-porcelain);
+  --color-parchment: var(--bg-parchment);
+  --color-oxblood: var(--accent-oxblood);
+  --color-brass: var(--accent-brass);
+  --color-charcoal: var(--ink-charcoal);
+
+  /* Compatibility aliases for inner pages */
+  --color-linen: var(--bg-parchment);
+  --color-gold: var(--accent-brass);
+  --color-ink: var(--ink-charcoal);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --font-serif: var(--font-caslon), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: var(--bg-porcelain);
+  color: var(--ink-charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-porcelain);
+  color: var(--ink-charcoal);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: var(--accent-oxblood);
+  color: var(--bg-porcelain);
+}
+
+.font-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+}
+
+.nav-label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
