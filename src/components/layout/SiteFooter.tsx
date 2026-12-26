@@ -6,16 +6,10 @@ interface SiteFooterProps {
   variant?: "full" | "compact";
 }
 
-export function SiteFooter({ variant = "compact" }: SiteFooterProps) {
+export function SiteFooter({ variant: _variant = "compact" }: SiteFooterProps) {
   return (
-    <footer
-      className={`bg-oxblood text-porcelain ${
-        variant === "full"
-          ? "flex min-h-svh flex-col justify-between pt-24 pb-10"
-          : "pt-20 pb-12"
-      }`}
-    >
-      {variant === "full" && (
+    <footer className="bg-oxblood text-porcelain pt-12 pb-10">
+      {/* {variant === "full" && (
         <div className="mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 items-center gap-12 px-6 py-10 md:px-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <h2 className="font-display text-[clamp(2.75rem,5vw,4.75rem)] leading-[1.02] text-porcelain">
@@ -47,10 +41,10 @@ export function SiteFooter({ variant = "compact" }: SiteFooterProps) {
             </div>
           </div>
         </div>
-      )}
+      )} */}
 
       <div className="mx-auto w-full max-w-[1440px] px-6 md:px-12">
-        <div className="grid grid-cols-1 gap-12 border-t border-porcelain/15 pt-14 pb-12 md:grid-cols-12">
+        <div className="grid grid-cols-1 gap-12 border-t border-porcelain/15 pt-10 pb-10 md:grid-cols-12">
           <div className="md:col-span-5">
             <Link
               href="/"
@@ -60,9 +54,9 @@ export function SiteFooter({ variant = "compact" }: SiteFooterProps) {
               <Image
                 src="/logo.webp"
                 alt="Love April Weddings"
-                width={180}
-                height={54}
-                className="h-12 w-auto object-contain"
+                width={260}
+                height={78}
+                className="h-16 w-auto object-contain md:h-20"
               />
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-porcelain/75">

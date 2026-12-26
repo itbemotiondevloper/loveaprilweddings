@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --bg-porcelain: #F8F5EF;
-  --bg-parchment: #E6DDD0;
+  --bg-porcelain: #FFFFFF;
+  --bg-parchment: #FFFFFF;
   --accent-oxblood: #411F2B;
-  --accent-brass: #A08B6B;
-  --ink-charcoal: #211E1B;
+  --accent-brass: #411F2B;
+  --ink-charcoal: #1C191A;
 
   --background: var(--bg-porcelain);
   --foreground: var(--ink-charcoal);
@@ -46,7 +46,7 @@ body {
 
 ::selection {
   background-color: var(--accent-oxblood);
-  color: var(--bg-porcelain);
+  color: #FFFFFF;
 }
 
 .font-display {
@@ -64,7 +64,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent-brass);
+  outline: 2px solid var(--accent-oxblood);
   outline-offset: 3px;
 }
 

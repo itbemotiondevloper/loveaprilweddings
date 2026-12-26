@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { siteConfig } from "@/data/site";
 import { planningProcess } from "@/data/services";
 import { MaskImage } from "@/components/motion/MaskImage";
 
@@ -28,10 +27,12 @@ export function PeopleAndProcessSection() {
             id="people-process-heading"
             className="font-display text-[clamp(2.25rem,3.8vw,3.25rem)] leading-[1.06] text-ink"
           >
-            {siteConfig.founder.name}
+            Crafted With Personal Attention.
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-ink/80 md:text-base">
-            {siteConfig.founder.teamNote}
+            Led by an intimate core team of two, we focus on one celebration at
+            a time—bringing in trusted specialists for larger gatherings so
+            every detail receives our undivided care.
           </p>
 
           <div className="mt-8 grid grid-cols-1 gap-6 border-t border-ink/15 pt-6 sm:grid-cols-2">
