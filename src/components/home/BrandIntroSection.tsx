@@ -9,8 +9,32 @@ export function BrandIntroSection() {
       aria-labelledby="philosophy-heading"
     >
       <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-10 px-6 md:px-12 lg:grid-cols-12">
-        {/* Oversized Editorial Statement + Concise Copy */}
-        <div className="lg:col-span-6">
+        {/* Left: Asymmetric Vertical Frame + Smaller Detail */}
+        <div className="relative lg:col-span-5">
+          <MaskImage
+            src="/images/editorial/bridal-lehenga-arch.jpg"
+            alt="Indian bride in an intricately embroidered ivory lehenga beside a heritage arch"
+            width={900}
+            height={1200}
+            parallax
+            containerClassName="aspect-[3/4] max-h-[68svh] w-full bg-parchment"
+            sizes="(max-width: 1024px) 100vw, 40vw"
+          />
+
+          <div className="mt-6 w-40 md:absolute md:-right-12 md:-bottom-8 md:mt-0 md:w-44">
+            <MaskImage
+              src="/images/details/bridal-embroidery-macro.jpg"
+              alt="Macro detail of embroidered ivory bridal fabric and heirloom jewellery"
+              width={400}
+              height={500}
+              containerClassName="aspect-[4/5] w-full border-4 border-porcelain bg-parchment"
+              sizes="180px"
+            />
+          </div>
+        </div>
+
+        {/* Right: Oversized Editorial Statement + Concise Copy */}
+        <div className="lg:col-span-5 lg:col-start-8">
           <RevealText>
             <h2
               id="philosophy-heading"
@@ -33,30 +57,6 @@ export function BrandIntroSection() {
               </Link>
             </div>
           </RevealText>
-        </div>
-
-        {/* Asymmetric Vertical Frame + Smaller Detail */}
-        <div className="relative lg:col-span-5 lg:col-start-8">
-          <MaskImage
-            src="/images/editorial/bridal-lehenga-arch.jpg"
-            alt="Indian bride in an intricately embroidered ivory lehenga beside a heritage arch"
-            width={900}
-            height={1200}
-            parallax
-            containerClassName="aspect-[3/4] max-h-[68svh] w-full bg-parchment"
-            sizes="(max-width: 1024px) 100vw, 40vw"
-          />
-
-          <div className="mt-6 w-40 md:absolute md:-bottom-8 md:-left-16 md:mt-0 md:w-44">
-            <MaskImage
-              src="/images/details/bridal-embroidery-macro.jpg"
-              alt="Macro detail of embroidered ivory bridal fabric and heirloom jewellery"
-              width={400}
-              height={500}
-              containerClassName="aspect-[4/5] w-full border-4 border-porcelain bg-parchment"
-              sizes="180px"
-            />
-          </div>
         </div>
       </div>
     </section>

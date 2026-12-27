@@ -87,7 +87,7 @@ export function HeroSection() {
         className="absolute top-0 right-0 h-full w-full overflow-hidden bg-charcoal"
       >
         <Image
-          src="/images/hero/palace-courtyard-hero.jpg"
+          src="/images/hero/palace-courtyard-hero-hd.jpg"
           alt="Luxury Indian wedding ceremony entrance through a floral-lined heritage palace pathway"
           fill
           priority

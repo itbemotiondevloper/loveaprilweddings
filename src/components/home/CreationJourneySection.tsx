@@ -77,15 +77,15 @@ export function CreationJourneySection() {
             { opacity: 1, y: 0, duration: 0.2 },
             0.4
           )
-          // Stage 2 -> Stage 3 (expands to full-screen)
+          // Stage 2 -> Stage 3 (same clean full-bleed wipe)
           .to(label2Ref.current, { opacity: 0, y: -12, duration: 0.2 }, 0.65)
           .fromTo(
             stage3Ref.current,
-            { clipPath: "inset(12% 12% 12% 12%)", scale: 0.94 },
+            { clipPath: "inset(100% 0% 0% 0%)", scale: 1.06 },
             {
               clipPath: "inset(0% 0% 0% 0%)",
               scale: 1,
-              duration: 0.4,
+              duration: 0.35,
               ease: "power2.inOut",
             },
             0.65
