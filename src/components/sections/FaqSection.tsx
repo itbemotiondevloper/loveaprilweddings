@@ -25,9 +25,7 @@ export function FaqSection({
   return (
     <section
       className={`${bgClass} ${
-        compact
-          ? "flex flex-col justify-center py-16 lg:h-svh lg:py-0 lg:pt-16"
-          : "py-20 md:py-28"
+        compact ? "py-14 md:py-20" : "py-20 md:py-28"
       }`}
       aria-labelledby="faq-heading"
     >

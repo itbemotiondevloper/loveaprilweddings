@@ -8,7 +8,7 @@ interface SiteFooterProps {
 
 export function SiteFooter({ variant: _variant = "compact" }: SiteFooterProps) {
   return (
-    <footer className="bg-oxblood text-porcelain pt-12 pb-10">
+    <footer className="bg-oxblood text-porcelain pt-2 pb-10">
       {/* {variant === "full" && (
         <div className="mx-auto grid w-full max-w-[1440px] flex-1 grid-cols-1 items-center gap-12 px-6 py-10 md:px-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
@@ -66,13 +66,13 @@ export function SiteFooter({ variant: _variant = "compact" }: SiteFooterProps) {
           </div>
 
           <div className="md:col-span-3">
-            <p className="nav-label mb-5 text-brass">Navigation</p>
-            <ul className="space-y-3 text-sm text-porcelain/80">
+            <p className="nav-label mb-5 text-white">Navigation</p>
+            <ul className="space-y-3 text-sm text-white/75">
               {siteConfig.navLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="transition-colors hover:text-brass"
+                    className="transition-colors hover:text-white"
                   >
                     {link.label}
                   </Link>
@@ -82,12 +82,12 @@ export function SiteFooter({ variant: _variant = "compact" }: SiteFooterProps) {
           </div>
 
           <div className="md:col-span-4">
-            <p className="nav-label mb-5 text-brass">Begin a Conversation</p>
-            <ul className="space-y-3 text-sm text-porcelain/80">
+            <p className="nav-label mb-5 text-white">Begin a Conversation</p>
+            <ul className="space-y-3 text-sm text-white/75">
               <li>
                 <a
                   href={siteConfig.contact.phoneHref}
-                  className="transition-colors hover:text-brass"
+                  className="transition-colors hover:text-white"
                 >
                   {siteConfig.contact.phone}
                 </a>
@@ -95,7 +95,7 @@ export function SiteFooter({ variant: _variant = "compact" }: SiteFooterProps) {
               <li>
                 <a
                   href={siteConfig.contact.emailHref}
-                  className="transition-colors hover:text-brass"
+                  className="transition-colors hover:text-white"
                 >
                   {siteConfig.contact.email}
                 </a>
@@ -105,7 +105,7 @@ export function SiteFooter({ variant: _variant = "compact" }: SiteFooterProps) {
                   href={siteConfig.contact.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="nav-label inline-block border border-porcelain/40 px-6 py-2.5 text-porcelain transition-colors hover:border-brass hover:bg-brass hover:text-charcoal"
+                  className="nav-label inline-block border border-white/40 px-6 py-2.5 text-white transition-colors hover:border-white hover:bg-white hover:text-oxblood"
                 >
                   WhatsApp Enquiry
                 </a>
@@ -116,7 +116,14 @@ export function SiteFooter({ variant: _variant = "compact" }: SiteFooterProps) {
 
         <div className="flex flex-col items-start justify-between gap-4 border-t border-porcelain/10 pt-7 text-xs text-porcelain/55 md:flex-row md:items-center">
           <p>© 2026 Love April Weddings. All rights reserved.</p>
-          <p>Concept imagery shown pending authentic portfolio.</p>
+          <div className="flex items-center gap-6">
+            <Link href="/privacy" className="transition-colors hover:text-porcelain">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="transition-colors hover:text-porcelain">
+              Terms &amp; Conditions
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

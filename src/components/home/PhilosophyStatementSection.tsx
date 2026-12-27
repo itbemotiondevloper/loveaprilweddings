@@ -3,7 +3,7 @@ import { MaskImage } from "@/components/motion/MaskImage";
 export function PhilosophyStatementSection() {
   return (
     <section
-      className="flex flex-col justify-center bg-parchment py-16 text-charcoal lg:h-svh lg:py-0 lg:pt-16"
+      className="bg-parchment py-14 text-charcoal md:py-20"
       aria-labelledby="words-heading"
     >
       <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-12 px-6 md:px-12 lg:grid-cols-12">
