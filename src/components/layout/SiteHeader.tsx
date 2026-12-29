@@ -58,10 +58,10 @@ export function SiteHeader() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`nav-label rounded-full px-5 py-2 transition-colors duration-300 ${
+                  className={`nav-label rounded-full px-5 py-2 ${
                     active
-                      ? "bg-white text-oxblood font-medium"
-                      : "text-white/80 hover:text-white"
+                      ? "bg-[#E8DFD1] text-[#1C191A] font-medium"
+                      : "text-white/85"
                   }`}
                 >
                   {item.label}
@@ -74,7 +74,7 @@ export function SiteHeader() {
           <div className="flex items-center gap-3">
             <Link
               href="/contact"
-              className="nav-label hidden rounded-full bg-white px-6 py-2.5 text-oxblood font-medium transition-colors duration-300 hover:bg-white/90 sm:inline-block"
+              className="nav-label hidden rounded-full bg-[#E8DFD1] px-6 py-2.5 text-[#1C191A] font-medium sm:inline-block"
             >
               Contact
             </Link>

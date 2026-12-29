@@ -8,7 +8,7 @@ export function BrandIntroSection() {
       className="flex flex-col justify-center bg-porcelain py-16 lg:h-svh lg:py-0 lg:pt-16"
       aria-labelledby="philosophy-heading"
     >
-      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-10 px-6 md:px-12 lg:grid-cols-12">
+      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-12 px-8 md:px-16 lg:grid-cols-12 lg:px-20">
         {/* Left: Asymmetric Vertical Frame + Smaller Detail */}
         <div className="relative lg:col-span-5">
           <MaskImage
@@ -27,7 +27,7 @@ export function BrandIntroSection() {
               alt="Macro detail of embroidered ivory bridal fabric and heirloom jewellery"
               width={400}
               height={500}
-              containerClassName="aspect-[4/5] w-full border-4 border-porcelain bg-parchment"
+              containerClassName="aspect-[4/5] w-full bg-parchment"
               sizes="180px"
             />
           </div>
@@ -43,7 +43,7 @@ export function BrandIntroSection() {
               The Art of <br />
               Celebrating Love.
             </h2>
-            <p className="mt-6 max-w-md text-base leading-relaxed text-charcoal/80">
+            <p className="mt-6 max-w-md text-[15px] leading-[1.7] text-charcoal/70">
               At Love April Weddings, we believe the most extraordinary
               celebrations are the ones that feel unmistakably yours—shaped
               with unhurried attention, one wedding at a time.

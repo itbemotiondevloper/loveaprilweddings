@@ -3,8 +3,8 @@
 :root {
   --bg-porcelain: #FFFFFF;
   --bg-parchment: #FFFFFF;
-  --accent-oxblood: #411F2B;
-  --accent-brass: #411F2B;
+  --accent-oxblood: #556b2f;
+  --accent-brass: #556b2f;
   --ink-charcoal: #1C191A;
 
   --background: var(--bg-porcelain);
@@ -52,7 +52,7 @@ body {
 .font-display {
   font-family: var(--font-serif);
   font-weight: 400;
-  letter-spacing: -0.025em;
+  letter-spacing: -0.015em;
 }
 
 .nav-label {

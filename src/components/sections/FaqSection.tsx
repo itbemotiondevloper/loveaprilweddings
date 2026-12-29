@@ -29,7 +29,7 @@ export function FaqSection({
       }`}
       aria-labelledby="faq-heading"
     >
-      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 gap-10 px-6 md:px-12 lg:grid-cols-12 lg:gap-12">
+      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 gap-10 px-8 md:px-16 lg:grid-cols-12 lg:gap-12 lg:px-20">
         <div className="lg:col-span-4">
           <h2
             id="faq-heading"
@@ -54,11 +54,11 @@ export function FaqSection({
         </div>
 
         <div className="lg:col-span-8">
-          <div className="border-t border-ink/15">
+          <div className="border-t border-ink/10">
             {displayedFaqs.map((faq) => {
               const isOpen = openId === faq.id;
               return (
-                <div key={faq.id} className="border-b border-ink/15">
+                <div key={faq.id} className="border-b border-ink/10">
                   <button
                     type="button"
                     onClick={() => setOpenId(isOpen ? null : faq.id)}

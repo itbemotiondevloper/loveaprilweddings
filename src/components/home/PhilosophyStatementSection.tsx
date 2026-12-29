@@ -6,7 +6,7 @@ export function PhilosophyStatementSection() {
       className="bg-parchment py-14 text-charcoal md:py-20"
       aria-labelledby="words-heading"
     >
-      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-12 px-6 md:px-12 lg:grid-cols-12">
+      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-12 px-8 md:px-16 lg:grid-cols-12 lg:px-20">
         <div className="lg:col-span-8">
           <h2 id="words-heading" className="nav-label text-brass">
             Words That Stay With Us

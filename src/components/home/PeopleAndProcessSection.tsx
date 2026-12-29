@@ -8,7 +8,7 @@ export function PeopleAndProcessSection() {
       className="flex flex-col justify-center bg-porcelain py-16 lg:h-svh lg:py-0 lg:pt-16"
       aria-labelledby="people-process-heading"
     >
-      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-10 px-6 md:px-12 lg:grid-cols-12 lg:gap-12">
+      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-12 px-8 md:px-16 lg:grid-cols-12 lg:gap-14 lg:px-20">
         {/* Left: Atelier Still Life */}
         <div className="lg:col-span-5">
           <MaskImage
@@ -29,13 +29,13 @@ export function PeopleAndProcessSection() {
           >
             Crafted With Personal Attention.
           </h2>
-          <p className="mt-4 text-sm leading-relaxed text-ink/80 md:text-base">
+          <p className="mt-4 text-[15px] leading-[1.7] text-ink/70">
             Led by an intimate core team of two, we focus on one celebration at
             a time—bringing in trusted specialists for larger gatherings so
             every detail receives our undivided care.
           </p>
 
-          <div className="mt-8 grid grid-cols-1 gap-6 border-t border-ink/15 pt-6 sm:grid-cols-2">
+          <div className="mt-8 grid grid-cols-1 gap-6 border-t border-ink/10 pt-6 sm:grid-cols-2">
             {planningProcess.map((step) => (
               <div key={step.stage}>
                 <h3 className="font-serif text-xl text-oxblood">

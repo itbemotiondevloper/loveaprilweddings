@@ -79,14 +79,14 @@ export function GalleryPreviewSection() {
           >
             A Collection of Celebrations.
           </h2>
-          <p className="mt-1.5 text-xs text-charcoal/55">
+          <p className="mt-1.5 text-[13px] text-charcoal/55">
             Concept imagery — curated editorial exhibition.
           </p>
         </div>
 
         <Link
           href="/gallery"
-          className="nav-label self-start border-b border-charcoal/40 pb-1 text-charcoal transition-colors hover:border-oxblood hover:text-oxblood md:self-auto"
+          className="nav-label self-start border-b border-charcoal/25 pb-1 text-charcoal/80 transition-colors hover:border-oxblood hover:text-oxblood md:self-auto"
         >
           View Gallery
         </Link>
